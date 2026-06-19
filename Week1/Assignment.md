@@ -8,7 +8,7 @@ Because of this, it is very important to protect and secure AI from falling into
 
 That is why I believe securing AI is just as important as developing it. If used responsibly, AI can improve lives and help solve many of the world's biggest challenges.
 
-**2) Classification of 15 Applications as AI or Traditional Software
+**2) Classification of 15 Applications as AI or Traditional Software**
 
 ## Introduction
 
@@ -36,7 +36,7 @@ Nowadays, we use many applications in our daily lives for communication, enterta
 
 From this classification, I learned that AI software and traditional software have different purposes. AI software can learn from data, make recommendations, and perform intelligent tasks, while traditional software follows fixed instructions programmed by developers. Both types of software are useful and play an important role in our daily lives.
 
-**3) Three Major Observations from My AI Experiment
+**3) Three Major Observations from My AI Experiment**
 
 ## Observation 1: Detailed Prompts Produce Better Results
 
