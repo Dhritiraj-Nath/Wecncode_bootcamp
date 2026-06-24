@@ -1,3 +1,6 @@
+### Todo: *Include a list of cybersecurity terms you hear during the Podcast Episode*
+
+
 # Reflection on Darknet Diaries Episode 162: Hieu
 
 After listening to Episode 162 of Darknet Diaries, I learned that cybercrime can have serious consequences for millions of people. The story of Hieu Minh Ngo was very interesting because it showed how a talented young hacker used his skills in the wrong way and later changed his life for the better.
